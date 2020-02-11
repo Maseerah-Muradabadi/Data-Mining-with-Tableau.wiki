@@ -29,3 +29,8 @@ Use Tableau Desktop and make the connection to an Excel file and get started!
 ![](https://github.com/Maseerah-Muradabadi/Data-Mining-with-Tableau/blob/master/Slide12.PNG)
 
 ![](https://github.com/Maseerah-Muradabadi/Data-Mining-with-Tableau/blob/master/Slide13.PNG)
+
+
+References:
+1. https://www.tableau.com/products/desktop/download
+2. https://help.tableau.com/current/guides/get-started-tutorial/en-us/get-started-tutorial-home.htm
